@@ -139,6 +139,7 @@ p {
 
 .container img {
     width: 400px;
+    border-radius: 20px;
 }
 
 .container {
